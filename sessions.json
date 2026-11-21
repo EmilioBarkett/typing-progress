@@ -412,5 +412,14 @@
     "avgWpm": 74.2,
     "bestWpm": 74.2,
     "accuracy": 97
+  },
+  {
+    "start": "2026-11-21T21:40:51.000Z",
+    "end": "2026-11-21T21:40:51.000Z",
+    "lessons": 1,
+    "minutes": 0.7,
+    "avgWpm": 65.3,
+    "bestWpm": 65.3,
+    "accuracy": 95.6
   }
 ]
