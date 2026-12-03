@@ -5,7 +5,7 @@ Each commit to this repo is one practice session.
 
 | Sessions | Lessons | Time practiced | Latest avg speed | Best lesson |
 | --- | --- | --- | --- | --- |
-| 47 | 749 | 6h 15m | 65.3 WPM | 100.5 WPM |
+| 48 | 751 | 6h 17m | 76 WPM | 100.5 WPM |
 
 ![Practice calendar](calendar.svg)
 
@@ -15,6 +15,7 @@ Each commit to this repo is one practice session.
 
 | Date | Lessons | Time | Avg WPM | Best WPM | Accuracy |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 11:17 | 2 | 1m | 76 | 76.2 | 97.1% |
 | 2026-11-21 14:40 | 1 | 1m | 65.3 | 65.3 | 95.6% |
 | 2026-11-19 08:03 | 1 | 1m | 74.2 | 74.2 | 97% |
 | 2026-11-14 13:57 | 2 | 1m | 74.2 | 77.5 | 96.8% |
